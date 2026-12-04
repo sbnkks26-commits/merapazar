@@ -130,7 +130,6 @@
   // Android geri tuşu: true -> uygulama içinde geri gidildi, false -> uygulamadan çık
   window.appBack = function () {
     if (route.name === 'home') return false;
-    if (route.name === 'quiz' && !confirm('Testten çıkmak istiyor musun? İlerlemen kaydedilmeyecek.')) return true;
     go({ name: 'home' });
     return true;
   };
